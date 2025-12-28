@@ -1,16 +1,63 @@
-# React + Vite
+# 📝 React Todo App - [Canlı Proje](https://samimsen-todo-app.netlify.app)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Basit ama işlevsel bir **React Todo Uygulaması**.  
+Kullanıcılar görev ekleyebilir, tamamlayabilir, filtreleyebilir ve kalan aktif görev sayısını görebilir.
 
-Currently, two official plugins are available:
+## 🚀 Özellikler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Yeni todo ekleme
+- Todo’ları **tamamlandı / aktif** olarak işaretleme
+- Todo’ları **duruma göre filtreleme**:
+  - All (Tümü)
+  - Active (Aktif)
+  - Completed (Tamamlananlar)
+- Aktif (tamamlanmamış) görev sayısını gösterme
+- Bileşen tabanlı, okunabilir React mimarisi
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Kullanılan Teknolojiler
 
-## Expanding the ESLint configuration
+- React (Functional Components)
+- React Hooks:
+  - `useState`
+  - `useEffect`
+- CSS ile basit arayüz tasarımı
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Proje Kurulumu
+
+# Depoyu klonla
+
+git clone https://github.com/samimsen/todo-app/
+
+# Klasöre gir
+
+cd todo-app
+
+# Bağımlılıkları yükle
+
+npm install
+
+# Geliştirme sunucusunu başlat
+
+npm run dev # (Vite kullanıyorsan)
+
+# veya
+
+npm start # (CRA / benzeri yapıdaysan)
+
+## 📁 Proje Yapısı (özet)
+
+```bash
+src/
+├── components/
+│   ├── TodoForm.jsx      # Yeni todo ekleme formu
+│   ├── TodoList.jsx      # Todo listesinin gösterimi
+│   ├── TodoFilter.jsx    # All / Active / Completed filtreleri
+│   └── Footer.jsx        # Alt bilgi alanı
+├── App.jsx               # Ana bileşen, state yönetimi ve akış
+├── App.css
+└── index.css
+```
